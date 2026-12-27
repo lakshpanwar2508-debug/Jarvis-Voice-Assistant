@@ -115,12 +115,12 @@ if __name__ == "__main__":
 
             word = recognizer.recognize_google(audio)
 
-            if word.lower() == "jervis":
+            if word.lower() == "jarvis":
 
                 speak("Yes")
 
                 with sr.Microphone() as source:
-                    print("Jervis Active...")
+                    print("Jarvis Active...")
                     audio = recognizer.listen(source)
 
                     command = recognizer.recognize_google(audio)
