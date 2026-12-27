@@ -1,8 +1,8 @@
-\# Leo - Personal Voice Assistant
+\# Jarvis - Personal Voice Assistant
 
 
 
-Leo is a Python-based personal voice assistant that can recognize voice commands and perform various tasks.
+jarvis is a Python-based personal voice assistant that can recognize voice commands and perform various tasks.
 
 
 
